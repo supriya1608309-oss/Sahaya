@@ -1,0 +1,13 @@
+{
+  "projectId": "73942582",
+  "functions": {
+    "sahaya-assist": {
+      "hasChanged": true,
+      "hash": "a573eef5bae77ec2241be0e37d582975c9fa8adce9a11d643cc784d4b392af7a"
+    },
+    "sahaya-tts": {
+      "hasChanged": true,
+      "hash": "ed1f05ea5036b2d3f33ef9d41649d8c6fc4ab26371e19cb7d1f2cffe26f50c13"
+    }
+  }
+}

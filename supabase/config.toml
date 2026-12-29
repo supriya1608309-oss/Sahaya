@@ -1,0 +1,5 @@
+[functions.sahaya-assist]
+verify_jwt = false
+
+[functions.sahaya-tts]
+verify_jwt = false
